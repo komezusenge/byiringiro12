@@ -1,0 +1,24 @@
+# HTML Only Website
+
+## Description
+This project is a multi-page website built using **pure HTML only** as required.
+
+## Pages
+- Home
+- About
+- Services
+- Contact
+- Form
+- Media
+
+## Technologies
+- HTML5 only
+
+## Screenshots
+
+
+## Author
+Name: KOMEZUSENGE Byiringiro
+
+## Submission
+Repository shared on GitHub and Figma.
