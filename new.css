@@ -1,0 +1,47 @@
+#start{
+    background-color: rgb(238, 144, 202);
+    text-align: center;
+    text-transform: capitalize;
+    font-size: medium;
+    padding: 3px;
+    
+}
+body{
+    background-image: url("router2.png")
+
+}
+
+a{
+    padding: 15px;
+    text-decoration: none;
+    color: black;
+}
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: medium;
+    color: rgb(255, 0, 136);
+    text-align: left;
+
+
+}
+.mama{
+  margin-top: 300px;
+  margin-bottom: -10px;
+}
+#intro{
+    text-align: center;
+    text-transform: capitalize;
+    color: white;
+}
+#footer-container{
+
+       background-color: #f49ac2;
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
+#kb{
+    margin-inline-end: 2px;
+    border-radius: 50%;
+}

@@ -1,33 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>contact</title>
-    </head>
-    <body>
-       <header>
-          
-            <div>
-                <h1>My HTML Only Website</h1>
-            <nav>
-            <a href="index.html">home</a>
-            <a href="about.html">about</a>
-            <a href="contact.html">contact</a>
-            <a href="services.html">services</a>
-            <a href="media.html">media</a>
-            <a href="form.html">form</a>
-       
-       </nav>
-    </div>   
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | BK NET</title>
+  <meta name="description" content="Contact BK NET for network device installation, configuration, troubleshooting, and professional networking solutions.">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <style>
     
-        <h1>Contact</h1></header>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
 
-<p>Email: <a href="mailto:komezusengebyiringiro@gmail.com">Send Email</a></p>
+    html, body {
+      height: 100%;
+    }
 
-<iframe
-  src="https://www.google.com/maps"
-  width="300"
-  height="200">
-</iframe>
-    </body>
+   body{
+    background-image: url("router2.png")
+
+}
+   
+    .page-container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+    }
+
+   
+    header {
+      background-color: #f49ac2;
+      padding: 15px 30px;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    
+    .page-title {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('network-bg.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .page-title h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .page-title p {
+      font-size: 18px;
+    }
+
+ 
+    .contact-section {
+      padding: 60px 40px;
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+
+    
+    .contact-info h2 {
+      margin-bottom: 15px;
+    }
+
+    .contact-info p {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+   
+    .contact-form {
+      
+      background: #fff;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .contact-infomation{
+      color: white;
+      text-align: left;
+      text-transform: capitalize;
+    }
+
+    .contact-form h2 {
+      margin-bottom: 20px;
+    }
+
+    .contact-form label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .contact-form textarea {
+      resize: vertical;
+      height: 120px;
+    }
+
+    .contact-form button {
+      background-color: #f49ac2;
+      border: none;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .contact-form button:hover {
+      background-color: #e683b0;
+    }
+
+   
+    footer {
+      background-color: #f49ac2;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-container">
+
+  
+    <header>
+      <div class="nav">
+        <div class="logo">BK NET</div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+   
+    <main>
+
+      
+      <section class="page-title">
+        <h1>Contact Us</h1>
+        <p>Get in Touch with BK NET for Reliable Networking Solutions</p>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact-section">
+
+        <!-- Contact Info -->
+        <div class="contact-infomation">
+          <h2>Get in Touch</h2>
+          <p>If you have questions about network devices, installations, or networking solutions, feel free to contact us.</p>
+          <p><strong>Email:</strong> info@bknet.com</p>
+          <p><strong>Phone:</strong> +250 790194716</p>
+          <p><strong>Location:</strong> Rwanda</p>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <h2>Send Us a Message</h2>
+          <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>© 2026 BK NET | Network Devices & Solutions</p>
+      <p>Written by Komezsenge Byiringiro</p>
+    </footer>
+
+  </div>
+</body>
 </html>

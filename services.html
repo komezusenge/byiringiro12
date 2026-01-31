@@ -1,60 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>services</title>
-    </head>
-    <body>  <header>
-            <div>
-                <h1>My HTML Only Website</h1>
-            <nav>
-            <a href="index.html">home</a>
-            <a href="about.html">about</a>
-            <a href="contact.html">contact</a>
-            <a href="services.html">services</a>
-            <a href="media.html">media</a>
-            <a href="form.html">form</a>
-       
-       </nav>
-    </div>   
-        </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | BK NET</title>
+  <meta name="description" content="BK NET provides professional network device services including installation, configuration, maintenance, and network security solutions.">
+  <link rel="icon" type="image/png" href="favicon.png">
 
-       <h1>Services</h1>
+  <style>
+    /* ====== Global Styles ====== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
 
-<section>
-  <h2>What We Offer</h2>
+    html, body {
+      height: 100%;
+    }
 
-  <ul>
-    <li>Web Design</li>
-    <li>Training</li>
-  </ul>
+    body{
+    background-image: url("router2.png")
 
-  <ol>
-    <li>Planning</li>
-    <li>Design</li>
-    <li>Delivery</li>
-  </ol>
+}
+    
 
-  <dl>
-    <dt>HTML</dt>
-    <dd>Markup Language</dd>
-  </dl>
-</section>
+    /* ====== Page Layout ====== */
+    .page-container {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
 
-<table border="1">
-  <caption>Service Table</caption>
-  <colgroup>
-    <col span="2">
-  </colgroup>
-  <thead>
-    <tr><th>Service</th><th>Price</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Website</td><td>$100</td></tr>
-  </tbody>
-  <tfoot>
-    <tr><td colspan="2">End</td></tr>
-  </tfoot>
-</table> 
-    </body>
+    main {
+      flex: 1;
+    }
+
+    /* ====== Header / Navigation ====== */
+    header {
+      background-color: #f49ac2;
+      padding: 15px 30px;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== Page Title Section ====== */
+    .page-title {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('network-bg.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .page-title h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .page-title p {
+      font-size: 18px;
+    }
+
+    /* ====== Services Section ====== */
+    .services {
+      padding: 60px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .service-card p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    /* ====== Footer ====== */
+    footer {
+      background-color: #f49ac2;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-container">
+
+    <!-- ===== Header ===== -->
+    <header>
+      <div class="nav">
+        <div class="logo">BK NET<img id="kb" src="network devices.jpg" alt="Sample Image" width="20" height="20"></div>
+        
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="media.html">Media</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    
+    <main>
+
+      <!-- Page Title -->
+      <section class="page-title">
+        <h1>Our Services</h1>
+        <p>Professional Network Device & Connectivity Solutions</p>
+      </section>
+
+      <!-- Services -->
+      <section class="services">
+        <div class="services-grid">
+
+          <div class="service-card">
+            <h3>Network Device Installation</h3>
+            <p>We install routers, switches, access points, and other network devices to ensure stable and efficient connectivity.</p>
+          </div>
+
+          <div class="service-card">
+            <h3>Network Configuration</h3>
+            <p>Professional configuration of network devices for optimal performance, security, and scalability.</p>
+          </div>
+
+          <div class="service-card">
+            <h3>Network Security</h3>
+            <p>Protect your network using firewalls, access control, and best security practices to prevent threats.</p>
+          </div>
+
+          <div class="service-card">
+            <h3>Maintenance & Troubleshooting</h3>
+            <p>We diagnose and fix network issues, perform maintenance, and ensure your network runs smoothly.</p>
+          </div>
+
+          <div class="service-card">
+            <h3>Home & Business Networking</h3>
+            <p>Custom networking solutions for homes, offices, and enterprises based on your needs.</p>
+          </div>
+
+          <div class="service-card">
+            <h3>Networking Training</h3>
+            <p>Learn networking concepts, device setup, and hands-on skills with our learning-by-doing approach.</p>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer>
+      <p>© 2026 BK NET | Network Devices & Solutions</p>
+      <p>Written by Komezsenge Byiringiro</p>
+    </footer>
+
+  </div>
+</body>
 </html>

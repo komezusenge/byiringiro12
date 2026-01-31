@@ -1,56 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <title>form</title>
-    </head>
-    <body>
-          <header>
-            <div>
-                <h1>My HTML Only Website</h1>
-            <nav>
-            <a href="index.html">home</a>
-            <a href="about.html">about</a>
-            <a href="contact.html">contact</a>
-            <a href="services.html">services</a>
-            <a href="media.html">media</a>
-            <a href="form.html">form</a>
-       
-       </nav>
-    </div>   
-        </header>
-        <form>
-<fieldset>
-<legend>Registration</legend>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request a Service | BK NET</title>
+  <meta name="description" content="Request professional network device services from BK NET. Installation, configuration, troubleshooting, and networking support.">
+  <link rel="icon" type="image/png" href="favicon.png">
 
-<label>Name:</label>
-<input type="text"><br>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+    }
 
-<label>Email:</label>
-<input type="email"><br>
+    body {
+      background-image: url(router2.png);
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #f49ac2;
+      padding: 15px 30px;
+    }
 
-<label>Password:</label>
-<input type="password"><br>
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
 
-<label>Message:</label>
-<textarea></textarea><br>
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
 
-<label>Choose:</label>
-<select>
-  <optgroup label="Group">
-    <option>Option 1</option>
-  </optgroup>
-</select>
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
 
-<input list="browsers">
-<datalist id="browsers">
-  <option value="Chrome">
-</datalist>
+    nav a {
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+    }
 
-<button type="submit">Submit</button>
+    nav a:hover {
+      text-decoration: underline;
+    }
 
+    .page-title {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url(jakub-zerdzicki-Wx6zqk5eUng-unsplash.jpg) center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 70px 20px;
+    }
 
-</fieldset>
-</form>
-    </body>
+    .page-title h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .page-title p {
+      font-size: 18px;
+    }
+
+    .form-section {
+      max-width: 800px;
+      margin: 60px auto;
+      background-image: url(istockphoto-680200502-1024x1024.jpg);
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-section h2 {
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      height: 120px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #f49ac2;
+    }
+
+    .submit-btn {
+      background-color: #f49ac2;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 4px;
+      display: block;
+      margin: auto;
+    }
+
+    .submit-btn:hover {
+      background-color: #e683b0;
+    }
+
+    footer {
+      background-color: #f49ac2;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo">BK NET</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-title">
+    <h1>Request a Networking Service</h1>
+    <p>Tell us about your network needs and we will assist you</p>
+  </section>
+
+  <section class="form-section">
+    <h2>Service Request Form</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone">
+      </div>
+
+      <div class="form-group">
+        <label for="service">Select Service</label>
+        <select id="service" name="service" required>
+          <option value="">-- Choose a Service --</option>
+          <option>Network Device Installation</option>
+          <option>Network Configuration</option>
+          <option>Network Troubleshooting</option>
+          <option>Network Security</option>
+          <option>Training & Learning</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Additional Details</label>
+        <textarea id="message" name="message"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Request</button>
+    </form>
+  </section>
+
+  
+  <footer>
+    <p>© 2026 BK NET | Network Devices & Solutions</p>
+    <p>Written by Komezsenge Byiringiro</p>
+  </footer>
+
+</body>
 </html>
